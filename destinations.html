@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Discover Egypt</title>
+    <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Discover Egypt</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html" class="active">Destinations</a>
+        <a href="itinerary.html">Itinerary</a>
+        <a href="food-culture.html">Food &amp; Culture</a>
+        <a href="tips.html">Travel Tips</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="page-intro">
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h1>Explore <span>Egypt</span></h1>
+        <p class="intro-text">
+            From timeless wonders to breathtaking coastlines, discover the places
+            that make every journey through Egypt unforgettable.
+        </p>
+    </section>
+
+    <section class="destinations-section" aria-label="Explore destinations">
+
+        <div class="filter-bar" role="group" aria-label="Filter destinations">
+            <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Places</button>
+            <button class="filter-btn" type="button" data-filter="historical" aria-pressed="false">Historical</button>
+            <button class="filter-btn" type="button" data-filter="nature" aria-pressed="false">Nature</button>
+            <button class="filter-btn" type="button" data-filter="coastal" aria-pressed="false">Coastal</button>
+        </div>
+
+        <div class="destination-grid">
+
+            <!-- Cairo & Giza -->
+            <article class="destination-card" data-category="historical">
+                <div class="card-image">
+                    <img src="images/cairo-giza.jpg" alt="The Pyramids of Giza and the Great Sphinx at sunset">
+                    <span class="image-label">A JOURNEY THROUGH TIME</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">01 / THE BEGINNING</p>
+                    <h2>Cairo &amp; Giza</h2>
+
+                    <p class="card-teaser">
+                        Stand before wonders that have amazed the world for thousands of years.
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            Explore the legendary Pyramids and meet the Great Sphinx face to face.
+                            Then dive into Cairo's lively streets, remarkable museums, and the
+                            fascinating stories hidden around every corner.
+                        </p>
+                        <span class="discover-link">Let the adventure begin <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Luxor -->
+            <article class="destination-card" data-category="historical nature">
+                <div class="card-image">
+                    <img src="images/luxor.jpg" alt="Ancient Luxor temple columns glowing in the golden sunset">
+                    <span class="image-label">THE WORLD'S GREATEST OPEN-AIR MUSEUM</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">02 / ANCIENT WONDERS</p>
+                    <h2>Luxor</h2>
+
+                    <p class="card-teaser">
+                        What if you could walk through the pages of ancient Egyptian history?
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            In Luxor, every temple has a tale to tell. Discover the magnificent
+                            Karnak Temple, cross to the Valley of the Kings, and watch the sunrise
+                            paint the ancient landscape in gold.
+                        </p>
+                        <span class="discover-link">Step into history <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Aswan -->
+            <article class="destination-card" data-category="nature historical">
+                <div class="card-image">
+                    <img src="images/aswan.jpg" alt="Traditional sailboats on the Nile beside a colorful Nubian village in Aswan">
+                    <span class="image-label">WHERE THE NILE SLOWS DOWN</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">03 / NILE MOMENTS</p>
+                    <h2>Aswan</h2>
+
+                    <p class="card-teaser">
+                        Imagine a golden sunset, a quiet Nile, and a sailboat drifting by.
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            Let the peaceful rhythm of Aswan take over. Sail on a traditional
+                            felucca, explore colorful Nubian villages, and enjoy warm hospitality
+                            and unforgettable views along the Nile.
+                        </p>
+                        <span class="discover-link">Find your peaceful escape <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Alexandria -->
+            <article class="destination-card" data-category="coastal historical">
+                <div class="card-image">
+                    <img src="images/alexandria.jpg" alt="Alexandria coastline and the Mediterranean Sea">
+                    <span class="image-label">THE MEDITERRANEAN CHARM</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">04 / BY THE SEA</p>
+                    <h2>Alexandria</h2>
+
+                    <p class="card-teaser">
+                        Feel the sea breeze in a city where history meets the Mediterranean.
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            Walk along the famous Corniche, admire the Citadel of Qaitbay,
+                            and enjoy the city's relaxed seaside atmosphere. Alexandria is
+                            the perfect mix of coastal beauty, culture, and history.
+                        </p>
+                        <span class="discover-link">Meet the city by the sea <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Red Sea -->
+            <article class="destination-card" data-category="coastal nature">
+                <div class="card-image">
+                    <img src="images/red-sea.jpg" alt="Clear turquoise water and a beautiful Red Sea coastal resort">
+                    <span class="image-label">A WORLD OF BLUE</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">05 / SEA &amp; SUN</p>
+                    <h2>The Red Sea</h2>
+
+                    <p class="card-teaser">
+                        Crystal-clear water, colorful reefs, and days you will wish could last forever.
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            Dive into a world of underwater beauty, discover vibrant coral reefs,
+                            or simply relax beside the sea. Whether you seek adventure or pure
+                            relaxation, the Red Sea is ready to surprise you.
+                        </p>
+                        <span class="discover-link">Dive into the experience <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- South Sinai -->
+            <article class="destination-card" data-category="nature coastal">
+                <div class="card-image">
+                    <img src="images/south-sinai.jpg" alt="The dramatic mountains and peaceful desert landscape of South Sinai">
+                    <span class="image-label">MOUNTAINS, DESERT &amp; SEA</span>
+                </div>
+
+                <div class="card-content">
+                    <p class="card-number">06 / WILD BEAUTY</p>
+                    <h2>South Sinai</h2>
+
+                    <p class="card-teaser">
+                        From majestic mountain peaks to peaceful shores, find a different kind of magic.
+                    </p>
+
+                    <div class="card-more">
+                        <p>
+                            Watch the sunrise from the mountains of Saint Catherine, discover
+                            the calm spirit of Dahab, and enjoy the stunning beaches of Sharm El Sheikh.
+                            South Sinai brings adventure, nature, and tranquility together.
+                        </p>
+                        <span class="discover-link">Discover its hidden magic <span aria-hidden="true">↗</span></span>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <p class="no-results" hidden>No destinations match this filter.</p>
+
+    </section>
+</main>
+
+<footer class="site-footer">
+    <p>Discover Egypt <span>•</span> Explore the beauty, history, and soul of Egypt.</p>
+</footer>
+
+</body>
+</html>
